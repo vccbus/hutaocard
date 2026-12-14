@@ -94,10 +94,4 @@
 
 胡桃卡能不能用，最终还是要看目标平台是否接受以及当前的风控规则。最稳妥的使用方式就是：通过官方渠道注册，完成实名认证，小额充值，先测试后长期使用。
 
-### 相关阅读
-
-- [胡桃卡 HuTaoCards 虚拟卡详细介绍](https://www.vccbus.com/hutaocards-virtual-card)
-- [胡桃卡虚拟信用卡申请与充值指南](https://www.vccbus.com/hutaocards-virtual-credit-card)
-- [FotonCard 虚拟卡平台](https://www.vccbus.com/2280.html)
-
 > 说明：虚拟卡的费用、充值方式、邀请码奖励、可用卡 BIN 和支付成功率可能随平台政策变化。使用前请以胡桃卡官方页面显示的信息为准。
